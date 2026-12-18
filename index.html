@@ -36,6 +36,7 @@ h2{font-size:clamp(30px,6vw,40px);line-height:1.05;margin:0 0 8px}
 .route h3{font-size:20px;line-height:1.2;font-weight:600;margin:3px 0 2px}
 .route p{margin:0}
 .route .meta{color:var(--muted);font-size:15px;margin-bottom:4px}
+.clip{display:block;width:100%;max-width:480px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#000;margin:8px 0}
 .meta b{color:var(--ink);font-weight:600}
 .soft{background:var(--soft)}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 32px}
@@ -64,16 +65,16 @@ footer p{font-size:14px}
 <section class="band" aria-labelledby="poradi">
 <div class="wrap">
 <h2 id="poradi">Pořadí</h2>
-<p class="sub">Mezi sériemi se střídáš s Lukášem, takže si mezitím odpočineš.</p>
+<p class="sub">U každého cviku je krátké video, jak se dělá. Mezi sériemi se střídáš s Lukášem, takže si mezitím odpočineš.</p>
 <ol class="route">
-<li><span class="n">1</span><div><h3>Stahování horní kladky</h3><p class="meta"><b>záda</b> · 2× 12 až 15</p><p>Sedni si, tyč stáhni k hrudníku a nahoru ji pouštěj pomalu.</p></div></li>
-<li><span class="n">2</span><div><h3>Tlak na prsa na stroji</h3><p class="meta"><b>prsa</b> · 2× 12 až 15</p><p>Rukojeti máš ve výšce prsou. Zatlač dopředu a pomalu je vrať.</p></div></li>
-<li><span class="n">3</span><div><h3>Přítah vsedě na kladce</h3><p class="meta"><b>záda</b> · 2× 12 až 15</p><p>Záda rovně, rukojeť přitáhni k břichu a lopatky stáhni k sobě.</p></div></li>
-<li><span class="n">4</span><div><h3>Tlak nad hlavu na stroji</h3><p class="meta"><b>ramena</b> · 2× 12 až 15</p><p>Opři se zády a zatlač nahoru. Když je stroj obsazený, vezmi si jednoručky a cvič vsedě.</p></div></li>
-<li><span class="n">5</span><div><h3>Zdvih jednoruček k ramenům</h3><p class="meta"><b>bicepsy</b> · 2× 12 až 15</p><p>Lokty u těla, činky zvedni k ramenům a pomalu spusť.</p></div></li>
-<li><span class="n">6</span><div><h3>Stahování lana na horní kladce</h3><p class="meta"><b>tricepsy</b> · 2× 12 až 15</p><p>Lokty u těla, lano nebo tyčku stáhni dolů, až máš ruce natažené.</p></div></li>
-<li><span class="n">7</span><div><h3>Prkno naproti sobě</h3><p class="meta"><b>břicho</b> · 2× 20 až 30 s</p><p>Na žíněnce čelem k sobě, na dlaních a klidně na kolenou, tělo rovně. Střídavě si plácáte pravou a levou.</p></div></li>
-<li><span class="n">8</span><div><h3>Pás vedle sebe</h3><p class="meta"><b>na závěr</b> · 10 až 15 min</p><p>Klus i chůze jsou v pořádku, jen držte tempo, při kterém si pořád povídáte. Posledních pár minut zpomal do chůze.</p></div></li>
+<li><span class="n">1</span><div><h3>Stahování horní kladky</h3><p class="meta"><b>záda</b> · 2× 12 až 15</p><video class="clip" src="v/1-lat-pulldown.mp4" poster="v/1-lat-pulldown.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: stahování horní kladky"></video><p>Sedni si, tyč stáhni k hrudníku a nahoru ji pouštěj pomalu.</p></div></li>
+<li><span class="n">2</span><div><h3>Tlak na prsa na stroji</h3><p class="meta"><b>prsa</b> · 2× 12 až 15</p><video class="clip" src="v/2-chest-press.mp4" poster="v/2-chest-press.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: tlak na prsa na stroji"></video><p>Rukojeti máš ve výšce prsou. Zatlač dopředu a pomalu je vrať.</p></div></li>
+<li><span class="n">3</span><div><h3>Přítah vsedě na kladce</h3><p class="meta"><b>záda</b> · 2× 12 až 15</p><video class="clip" src="v/3-seated-cable-row.mp4" poster="v/3-seated-cable-row.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: přítah vsedě na kladce"></video><p>Záda rovně, rukojeť přitáhni k břichu a lopatky stáhni k sobě.</p></div></li>
+<li><span class="n">4</span><div><h3>Tlak nad hlavu na stroji</h3><p class="meta"><b>ramena</b> · 2× 12 až 15</p><video class="clip" src="v/4-shoulder-press.mp4" poster="v/4-shoulder-press.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: tlak nad hlavu na stroji"></video><p>Opři se zády a zatlač nahoru. Když je stroj obsazený, vezmi si jednoručky a cvič vsedě.</p></div></li>
+<li><span class="n">5</span><div><h3>Zdvih jednoruček k ramenům</h3><p class="meta"><b>bicepsy</b> · 2× 12 až 15</p><video class="clip" src="v/5-biceps-curl.mp4" poster="v/5-biceps-curl.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: zdvih jednoruček"></video><p>Lokty u těla, činky zvedni k ramenům a pomalu spusť.</p></div></li>
+<li><span class="n">6</span><div><h3>Stahování lana na horní kladce</h3><p class="meta"><b>tricepsy</b> · 2× 12 až 15</p><video class="clip" src="v/6-triceps-pushdown.mp4" poster="v/6-triceps-pushdown.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: stahování kladky na tricepsy"></video><p>Lokty u těla, lano nebo tyčku stáhni dolů, až máš ruce natažené.</p></div></li>
+<li><span class="n">7</span><div><h3>Prkno naproti sobě</h3><p class="meta"><b>břicho</b> · 2× 20 až 30 s</p><video class="clip" src="v/7-plank.mp4" poster="v/7-plank.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: prkno"></video><p>Na žíněnce čelem k sobě, na dlaních a klidně na kolenou, tělo rovně. Střídavě si plácáte pravou a levou.</p></div></li>
+<li><span class="n">8</span><div><h3>Pás vedle sebe</h3><p class="meta"><b>na závěr</b> · 10 až 15 min</p><video class="clip" src="v/8-treadmill.mp4" poster="v/8-treadmill.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: chůze na pásu"></video><p>Klus i chůze jsou v pořádku, jen držte tempo, při kterém si pořád povídáte. Posledních pár minut zpomal do chůze.</p></div></li>
 </ol>
 </div>
 </section>
@@ -112,11 +113,18 @@ footer p{font-size:14px}
 <li>V malé studii lehké cvičení svaly nebolelo a po těžším cvičení o dva dny později bolely méně. Proto dneska lehce.</li>
 </ul>
 <p class="src">Zdroje: <a href="https://pubmed.ncbi.nlm.nih.gov/40505704/">Barton 2025</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/26506060/">Focht 2015</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/36889325/">Hutchinson 2023</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/27390185/">Zenko 2016</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/21780850/">Ekkekakis 2011</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/35507232/">Bok 2022</a>, <a href="https://pubmed.ncbi.nlm.nih.gov/17707693/">Lavender 2008</a>.</p>
+<p class="src">Videa: <a href="https://wger.de/en/exercise/355/view-base">1</a> a <a href="https://wger.de/en/exercise/1192/view-base">5</a> Goulart (wger.de), <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, upravené klipy jsou pod stejnou licencí; <a href="https://www.youtube.com/watch?v=Lbh8q_w8nqc">2</a>, <a href="https://www.youtube.com/watch?v=IdxpKBDKB04">3</a>, <a href="https://www.youtube.com/watch?v=gcE-Xj-7qik">4</a>, <a href="https://www.youtube.com/watch?v=ktW6a4PMFKs">6</a> a <a href="https://www.youtube.com/watch?v=N8IAVtk6o3I">8</a> Fitnessyard a <a href="https://www.youtube.com/watch?v=4_cA-M8Caq4">7</a> Sable Keith (YouTube), <a href="https://support.google.com/youtube/answer/2797468">CC BY</a>. Všechna jsou zkrácená, zmenšená a bez zvuku.</p>
 </div>
 </section>
 </main>
 <footer class="band top">
 <div class="wrap"><p>Plán z rešerše studií, ne rada trenéra. Sestaveno 18. 12. 2026.</p></div>
 </footer>
+<script>{
+const vs=[...document.querySelectorAll("video.clip")];
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!still)e.target.play().catch(()=>{});else e.target.pause()}},{threshold:.25});
+for(const v of vs){io.observe(v);v.addEventListener("click",()=>{if(v.paused)v.play().catch(()=>{});else v.pause()})}
+}</script>
 </body>
 </html>
