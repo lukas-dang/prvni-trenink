@@ -39,13 +39,9 @@ h2{font-size:clamp(30px,6vw,40px);line-height:1.05;margin:0 0 8px}
 .route .meta{color:var(--muted);font-size:15px;margin-bottom:4px}
 .clip{display:block;width:100%;max-width:480px;height:auto;aspect-ratio:16/9;border-radius:10px;background:#000;margin:8px 0}
 .meta b{color:var(--ink);font-weight:600}
-.rate{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
-.rate button{font:inherit;font-size:15px;font-weight:600;min-height:40px;padding:6px 16px;border-radius:999px;border:2px solid var(--dot);background:transparent;color:var(--ink);cursor:pointer}
-.rate button[aria-pressed="true"]{background:var(--dot);color:#23151b}
 .soft{background:var(--soft)}
-.how,.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 32px}
-.sum{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
-.how h3,.sum h3{font-size:19px;line-height:1.25;font-weight:600;margin:0 0 4px}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 32px}
+.how h3{font-size:19px;line-height:1.25;font-weight:600;margin:0 0 4px}
 .how p{margin:0}
 .list{margin:0;padding-left:1.2em}
 .list li{margin:0 0 10px}
@@ -62,7 +58,6 @@ footer p{font-size:14px}
 <div class="wrap">
 <h1>Tvůj třetí trénink</h1>
 <p class="lede">Ve Form Factory na Podkovářské, asi 50 minut. Je tu všechno, co tě bavilo, nic z toho, co tě nebavilo, a dvě novinky na zkoušku. Začínáte na pásu vedle sebe, jak jste zvyklí.</p>
-<p>U každého cviku si zase zaklikni, jestli tě baví. Podle toho poskládáme další trénink.</p>
 </div>
 </header>
 <main>
@@ -71,29 +66,17 @@ footer p{font-size:14px}
 <h2 id="poradi">Pořadí</h2>
 <p class="sub">U každého cviku je krátké video, jak se dělá. Mezi sériemi se střídáš s Lukášem, takže si mezitím odpočineš. Když máš chuť, sérii přidej, když ne, vynech ji.</p>
 <ol class="route">
-<li data-id="pas-rozehrati"><span class="n">1</span><div><h3>Pás na rozehřátí</h3><p class="meta"><b>vedle sebe</b> · baví vás · asi 5 min</p><video class="clip" src="v/8-treadmill.mp4" poster="v/8-treadmill.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: chůze na pásu"></video><p>Chůzí nebo lehkým klusem, při kterém si pořád povídáte.</p><div class="rate" role="group" aria-label="Baví tě pás na rozehřátí?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="veslo"><span class="n">2</span><div><h3>Veslo ve štafetě</h3><p class="meta"><b>nohy a záda</b> · na zkoušku · střídáte se po minutě, asi 6 min</p><video class="clip" src="v/12-rowing-machine.mp4" poster="v/12-rowing-machine.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: veslařský trenažér"></video><p>Zkuste dát dohromady 1 000 metrů, displej mezi střídáním nenulujte. Je to leg press a přítah v jednom: odtlač se nohama a pak přitáhni držadlo k břichu. Zpátky nejdřív natáhni ruce, s rovnými zády se předkloň z kyčlí a až potom pokrč kolena.</p><div class="rate" role="group" aria-label="Baví tě veslo?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="leg-press"><span class="n">3</span><div><h3>Leg press</h3><p class="meta"><b>nohy</b> · bavilo tě · 3× 12 až 15</p><video class="clip" src="v/9-leg-press.mp4" poster="v/9-leg-press.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: leg press"></video><p>Chodidla dej na plošinu na šířku ramen. Nohy pomalu pokrč, jen tak hluboko, aby bedra i zadek zůstaly opřené, a zase plošinu odtlač. Kolena na konci nepropínej.</p><div class="rate" role="group" aria-label="Baví tě leg press?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="horni-kladka"><span class="n">4</span><div><h3>Stahování horní kladky</h3><p class="meta"><b>záda</b> · bavilo tě · 3× 12 až 15</p><video class="clip" src="v/1-lat-pulldown.mp4" poster="v/1-lat-pulldown.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: stahování horní kladky"></video><p>Sedni si, tyč stáhni k hrudníku a nahoru ji pouštěj pomalu.</p><div class="rate" role="group" aria-label="Baví tě stahování horní kladky?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="bricho"><span class="n">5</span><div><h3>Břicho na stroji</h3><p class="meta"><b>břicho</b> · na zkoušku · 1 až 2× 12 až 15</p><video class="clip" src="v/13-abdominal-crunch-machine.mp4" poster="v/13-abdominal-crunch-machine.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: břišní stroj"></video><p>Břicho sis přála a zatím na něj nedošlo. Opři se zády, popruhy nebo madla drž u hrudníku, silou břicha se předkloň a pomalu se vrať. Vezmi si lehkou váhu, a kdyby tě při tom bolela záda, skonči. Když tam ten stroj nenajdete, přeskočte ho.</p><div class="rate" role="group" aria-label="Baví tě břicho na stroji?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="predkopavani"><span class="n">6</span><div><h3>Předkopávání</h3><p class="meta"><b>přední strana stehen</b> · bavilo tě · 2× 12 až 15</p><video class="clip" src="v/10-leg-extension.mp4" poster="v/10-leg-extension.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: předkopávání"></video><p>Opěrku máš těsně nad kotníky. Nohy natáhni dopředu a pomalu je spusť.</p><div class="rate" role="group" aria-label="Baví tě předkopávání?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
-<li data-id="pritah-vsede"><span class="n">7</span><div><h3>Přítah vsedě na kladce</h3><p class="meta"><b>záda</b> · bavilo tě · 2× 12 až 15</p><video class="clip" src="v/3-seated-cable-row.mp4" poster="v/3-seated-cable-row.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: přítah vsedě na kladce"></video><p>Záda rovně, rukojeť přitáhni k břichu a lopatky stáhni k sobě.</p><div class="rate" role="group" aria-label="Baví tě přítah vsedě?"><button type="button" value="bavi" aria-pressed="false">Baví</button><button type="button" value="nevim" aria-pressed="false">Nevím</button><button type="button" value="nebavi" aria-pressed="false">Nebaví</button></div></div></li>
+<li><span class="n">1</span><div><h3>Pás na rozehřátí</h3><p class="meta"><b>vedle sebe</b> · baví vás · asi 5 min</p><video class="clip" src="v/8-treadmill.mp4" poster="v/8-treadmill.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: chůze na pásu"></video><p>Chůzí nebo lehkým klusem, při kterém si pořád povídáte.</p></div></li>
+<li><span class="n">2</span><div><h3>Veslo ve štafetě</h3><p class="meta"><b>nohy a záda</b> · na zkoušku · střídáte se po minutě, asi 6 min</p><video class="clip" src="v/12-rowing-machine.mp4" poster="v/12-rowing-machine.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: veslařský trenažér"></video><p>Zkuste dát dohromady 1 000 metrů, displej mezi střídáním nenulujte. Je to leg press a přítah v jednom: odtlač se nohama a pak přitáhni držadlo k břichu. Zpátky nejdřív natáhni ruce, s rovnými zády se předkloň z kyčlí a až potom pokrč kolena.</p></div></li>
+<li><span class="n">3</span><div><h3>Leg press</h3><p class="meta"><b>nohy</b> · bavilo tě · 3× 12 až 15</p><video class="clip" src="v/9-leg-press.mp4" poster="v/9-leg-press.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: leg press"></video><p>Chodidla dej na plošinu na šířku ramen. Nohy pomalu pokrč, jen tak hluboko, aby bedra i zadek zůstaly opřené, a zase plošinu odtlač. Kolena na konci nepropínej.</p></div></li>
+<li><span class="n">4</span><div><h3>Stahování horní kladky</h3><p class="meta"><b>záda</b> · bavilo tě · 3× 12 až 15</p><video class="clip" src="v/1-lat-pulldown.mp4" poster="v/1-lat-pulldown.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: stahování horní kladky"></video><p>Sedni si, tyč stáhni k hrudníku a nahoru ji pouštěj pomalu.</p></div></li>
+<li><span class="n">5</span><div><h3>Břicho na stroji</h3><p class="meta"><b>břicho</b> · na zkoušku · 1 až 2× 12 až 15</p><video class="clip" src="v/13-abdominal-crunch-machine.mp4" poster="v/13-abdominal-crunch-machine.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: břišní stroj"></video><p>Břicho sis přála a zatím na něj nedošlo. Opři se zády, popruhy nebo madla drž u hrudníku, silou břicha se předkloň a pomalu se vrať. Vezmi si lehkou váhu, a kdyby tě při tom bolela záda, skonči. Když tam ten stroj nenajdete, přeskočte ho.</p></div></li>
+<li><span class="n">6</span><div><h3>Předkopávání</h3><p class="meta"><b>přední strana stehen</b> · bavilo tě · 2× 12 až 15</p><video class="clip" src="v/10-leg-extension.mp4" poster="v/10-leg-extension.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: předkopávání"></video><p>Opěrku máš těsně nad kotníky. Nohy natáhni dopředu a pomalu je spusť.</p></div></li>
+<li><span class="n">7</span><div><h3>Přítah vsedě na kladce</h3><p class="meta"><b>záda</b> · bavilo tě · 2× 12 až 15</p><video class="clip" src="v/3-seated-cable-row.mp4" poster="v/3-seated-cable-row.jpg" width="480" height="270" autoplay muted loop playsinline preload="auto" aria-label="Video: přítah vsedě na kladce"></video><p>Záda rovně, rukojeť přitáhni k břichu a lopatky stáhni k sobě.</p></div></li>
 </ol>
 </div>
 </section>
-<section class="band soft" aria-labelledby="hodnoceni">
-<div class="wrap">
-<h2 id="hodnoceni">Co tě bavilo</h2>
-<p class="sub" id="r-empty">Zatím nic. U každého cviku zaklikni Baví, Nevím, nebo Nebaví.</p>
-<div class="sum">
-<div hidden><h3>Baví</h3><ul class="list" id="r-bavi"></ul></div>
-<div hidden><h3>Nevím</h3><ul class="list" id="r-nevim"></ul></div>
-<div hidden><h3>Nebaví</h3><ul class="list" id="r-nebavi"></ul></div>
-</div>
-<p class="after">Hodnocení zůstane v tvém mobilu. Podle něj poskládáme příští trénink.</p>
-</div>
-</section>
-<section class="band" aria-labelledby="jak">
+<section class="band soft" aria-labelledby="jak">
 <div class="wrap">
 <h2 id="jak">Jak na to</h2>
 <div class="how">
@@ -105,7 +88,7 @@ footer p{font-size:14px}
 </div>
 </div>
 </section>
-<section class="band soft" aria-labelledby="pred">
+<section class="band" aria-labelledby="pred">
 <div class="wrap">
 <h2 id="pred">Než vyrazíš</h2>
 <ul class="list">
@@ -118,7 +101,7 @@ footer p{font-size:14px}
 <p class="after">Na místě nech tašku ve skříňce a stroj po sobě otři dezinfekcí.</p>
 </div>
 </section>
-<section class="band" aria-labelledby="proc">
+<section class="band soft" aria-labelledby="proc">
 <div class="wrap">
 <h2 id="proc">Proč zrovna takhle</h2>
 <ul class="list">
@@ -142,28 +125,6 @@ const vs=[...document.querySelectorAll("video.clip")];
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&!still)e.target.play().catch(()=>{});else e.target.pause()}},{threshold:.25});
 for(const v of vs){io.observe(v);v.addEventListener("click",()=>{if(v.paused)v.play().catch(()=>{});else v.pause()})}
-const KEY="trenink-hana-v6";
-const RATINGS=["bavi","nevim","nebavi"];
-const exercises=[...document.querySelectorAll(".route li[data-id]")];
-let ratings={};
-try{ratings=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-const render=()=>{
-for(const li of exercises)for(const b of li.querySelectorAll(".rate button"))b.setAttribute("aria-pressed",String(ratings[li.dataset.id]===b.value));
-for(const r of RATINGS){
-const list=document.getElementById("r-"+r);
-const names=exercises.filter(li=>ratings[li.dataset.id]===r).map(li=>li.querySelector("h3").textContent);
-list.replaceChildren(...names.map(n=>{const item=document.createElement("li");item.textContent=n;return item}));
-list.parentElement.hidden=!names.length;
-}
-document.getElementById("r-empty").hidden=exercises.some(li=>ratings[li.dataset.id]);
-};
-for(const li of exercises)for(const b of li.querySelectorAll(".rate button"))b.addEventListener("click",()=>{
-const id=li.dataset.id;
-if(ratings[id]===b.value)delete ratings[id];else ratings[id]=b.value;
-try{localStorage.setItem(KEY,JSON.stringify(ratings))}catch{}
-render();
-});
-render();
 }</script>
 </body>
 </html>
